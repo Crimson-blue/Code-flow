@@ -1,0 +1,38 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local Databases, Vector Stores & Cloned Repos
+data/
+*.db
+*.sqlite
+*.sqlite3
+chroma_store/
+.cache/
+tmp/
+temp/
+
+# Node / Frontend (Vite + React)
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
