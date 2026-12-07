@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Code Flow — Next-Gen GitHub Repository Analyser & Architectural Sandbox
 
 **Code Flow** combines deterministic static analysis (Tree-sitter ASTs, NetworkX directed graphs, Git commit history) with local-first or cloud AI (bottom-up multi-lens summarization and AST-chunked RAG) inside an interactive React Flow architectural canvas.
@@ -19,3 +20,7 @@ python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env
+=======
+# Code-flow
+A repo analyser tool
+>>>>>>> 98610cb58425c1e4838ca0545220443d489060fb
